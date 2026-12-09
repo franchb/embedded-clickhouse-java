@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5.0.2
@@ -60,10 +60,10 @@ jobs:
           }
 
           failed=0
-          verify_bytecode embedded-clickhouse           52 "Java 8"  || failed=1
-          verify_bytecode embedded-clickhouse-junit4     52 "Java 8"  || failed=1
-          verify_bytecode embedded-clickhouse-junit5     52 "Java 8"  || failed=1
-          verify_bytecode embedded-clickhouse-spring-boot 61 "Java 17" || failed=1
+          verify_bytecode embedded-clickhouse             69 "Java 25" || failed=1
+          verify_bytecode embedded-clickhouse-junit4      69 "Java 25" || failed=1
+          verify_bytecode embedded-clickhouse-junit5      69 "Java 25" || failed=1
+          verify_bytecode embedded-clickhouse-spring-boot 69 "Java 25" || failed=1
           exit $failed
 
       - name: Check Gradle wrapper
@@ -89,7 +89,7 @@ jobs:
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5.0.2
@@ -125,7 +125,7 @@ jobs:
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5.0.2
